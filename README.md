@@ -10,4 +10,8 @@ Copia archivos y proyectos enteros a un disco de archivo, comprueba cada copia y
 
 TidalMove no se conecta a internet: para actualizarlo, descarga aquí la versión nueva. Cada versión incluye su SHA-256.
 
-Aquí solo están los instaladores.
+Aquí solo están las descargas.
+
+## Sin instalar
+
+Descarga **TidalMove.exe** de la misma página, guárdalo en una carpeta tuya y ábrelo. Para actualizarlo, ciérralo y sustituye el archivo por el nuevo. Tus reglas y tu historial se conservan.
